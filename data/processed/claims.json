@@ -1,0 +1,1535 @@
+{
+  "sabandari": [
+    {
+      "claim_number": 1,
+      "claim": "15 min. massage for two at arrival or at another moment of your choice",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 2,
+      "claim": "15x5m Swimming Pool",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 3,
+      "claim": "A Deluxe Room with a King Size Bed that can also be equipped with Twin Beds on simple request. It has a Private Terrace and an Open Air Rain Shower",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 4,
+      "claim": "A Deluxe Room with a King Size Poster Bed, a Private Terrace and a half open Rain Shower",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 5,
+      "claim": "A Standard Room with a King Size Bed, a Private Terrace and an Open Air Rain Shower",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 6,
+      "claim": "A Standard Room with a King Size Poster Bed and a Private Terrace",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 7,
+      "claim": "A complimentary Afternoon Tea is served between 16:00 and 17:00. Make your choice from our Tea Menu or ask for freshly brewed coffee from the French Press",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 8,
+      "claim": "A floral foot bath and a relaxing spa style foot massage is followed by a complete treatment of your feet and toe nails",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 9,
+      "claim": "A refreshing welcome drink",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 10,
+      "claim": "A special neck, shoulder, arm and back massage. A very good choice in order to relieve upper body tension",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 11,
+      "claim": "A traditional, one hour, full body massage followed by a milk body scrub to remove dead skin cells. Then a milk bath to cleanse and stimulate the skin",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 12,
+      "claim": "A ‘Bali holiday’ could not be complete without a visit to the spa where quality and hygiene are paramount and where you can surrender yourself to the rituals of a relaxing spa, which you so richly deserve",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 13,
+      "claim": "All treatments are by appointment only",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 14,
+      "claim": "Bali is known as the ‘Island of the Gods’. No wonder the Masceti temple is one of the hotel’s neighbors and that from the open living room, you can see a small forest temple, at the other side of the rice field",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 15,
+      "claim": "Bali is nice, no, it is paradise. Sun, spectacular nature, friendly people, delicious food, culture, sea and beach, authenticity. It is a long list. The ideal holiday destination. And for boutique hotels Ubud is like a natural habitat",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 16,
+      "claim": "Balinese Boreh Therapy (2 hours)",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 17,
+      "claim": "Balinese Traditional Massage",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 18,
+      "claim": "Balinese wedding outfits for bride and groom",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 19,
+      "claim": "Because Villa Sabandari has only 6 rooms, we don’t have a buffet or à la carte breakfast. We serve a copious, daily changing breakfast, which will be served at the time and place of your choice",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 20,
+      "claim": "Besides all this, we offer many possibilities for tours in the neighborhood",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 21,
+      "claim": "Breakfast in the Garden",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 22,
+      "claim": "Breakfast, Snacks & Drinks",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 23,
+      "claim": "Ceremony by a Balinese Mangku (Priest)",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 24,
+      "claim": "Combination of traditional massage techniques and acupressure. It helps to relieve muscle pain and tension",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 25,
+      "claim": "Complimentary Fruit Basket",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 26,
+      "claim": "Complimentary fruit basket",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 27,
+      "claim": "Daily Room Service",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 28,
+      "claim": "Daily afternoon tea (served between 16:00 and 17:00)",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 29,
+      "claim": "Day tour in an air conditioned car with driver",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 30,
+      "claim": "Decoration of the room",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 31,
+      "claim": "Enjoy the Personal Service & the Cozy Atmosphere",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 32,
+      "claim": "Flowers and fruit in your room on arrival. Free mineral water",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 33,
+      "claim": "Focuses on the feet with kneading strokes and reflexology. The perfect reviving treatment for tired feet and lower legs",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 34,
+      "claim": "Foods & Drinks",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 35,
+      "claim": "For both the classical, Western treatments and the traditional treatments we use only the highest quality products",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 36,
+      "claim": "Gamelan Music during the ceremony",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 37,
+      "claim": "Herbal Bath – Mandi Lulur (2 hours)",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 38,
+      "claim": "In Villa Sabandari Spa our primary objective is to contribute to the well being of our guests",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 39,
+      "claim": "In the massage salon you can enjoy a variety of traditional treatments using local products, fresh Balinese herbs, spices and herbal oils",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 40,
+      "claim": "King / 2 Single Beds",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 41,
+      "claim": "King size poster bed",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 42,
+      "claim": "LEGONG a ground floor room with view of the pool and the tropical garden",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 43,
+      "claim": "Massage of arms and fingers & cuticle treatment. A sculpting hand and lower arm massage completes the treatment",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 44,
+      "claim": "Milk bath – Mandi Susu (2 hours)",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 45,
+      "claim": "Perfectly Located for Tours & Escapades",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 46,
+      "claim": "Privacy has always been a very important issue for Villa Sabandari. We only keep a very limited number of data from our (potential) customers",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 47,
+      "claim": "Refreshing Green Tea Scrub (2 hours)",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 48,
+      "claim": "Relaxing Foot Massage (30 min)",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 49,
+      "claim": "Rollaway Beds Available",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 50,
+      "claim": "Shampoo and conditioning treatment for your hair and scalp with a herbal cream followed by a relaxing neck and shoulder massage",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 51,
+      "claim": "Shower – Separate",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 52,
+      "claim": "Shower – separate",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 53,
+      "claim": "Small Resort in the Rice Fields",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 54,
+      "claim": "Spa (Beauty/Wellness Salon)",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 55,
+      "claim": "Spa Accommodation in Ubud Bali",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 56,
+      "claim": "Special treatments for the whole body",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 57,
+      "claim": "The BARONG room",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 58,
+      "claim": "The Drinks menu offers a wide range of cocktails, a white and red house wine that can be ordered by the glass, fresh fruit juices and soft drinks",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 59,
+      "claim": "The Half Open Rain Shower looks out over a small private Garden",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 60,
+      "claim": "The beauty salon offers classical Western facial treatments, body care, waxing, manicure and pedicure",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 61,
+      "claim": "The beauty salon’s interior decoration is at top European standards with the same furniture and equipment you would expect at home, but in the exotic surroundings of a Spa Accommodation in Ubud Bali",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 62,
+      "claim": "The room has Cable TV and a Bath Tub in a small Private Garden",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 63,
+      "claim": "The room has a Private Balcony and an Open Air Rain Shower",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 64,
+      "claim": "The room has a splendid View of the Rice Fields, the small family temple of Peliatan Royalty and the villa’s Tropical Garden and infinity Pool",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 65,
+      "claim": "The treatment products have a natural composition and consist of essential oils, algae and plants, aromatic oils and plant extracts",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 66,
+      "claim": "This therapeutic massage, using an ancient Balinese spice recipe, increases the blood circulation and relieves stress and body pain",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 67,
+      "claim": "This treatment starts with a full body massage. A green tea paste is applied. Your treatment is completed with a relaxing and refreshing sea salt bath",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 68,
+      "claim": "To/from central Ubud (from 10:00 until 22:30)",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 69,
+      "claim": "Tours & Escapades",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 70,
+      "claim": "Traditional massage followed by a body scrub with Lulur to remove your dead skin cells. Next is a yoghurt splash and a relaxing flower bath",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 71,
+      "claim": "Ubud’s Mastery in Art of Tourism",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 72,
+      "claim": "View of the Rice Fields, the small family temple of Peliatan Royalty, the Tropical Garden and Infinity Pool",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 73,
+      "claim": "Villa Sabandari is a nice location for a small Traditional Balinese Wedding- or Blessing Ceremony",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 74,
+      "claim": "Villa Sabandari offers a breathtaking view of the rice fields that surround Ubud. Yet you can walk to the centre of town in no time",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 75,
+      "claim": "Villa Sabandari’s Spa also offers following classical treatments",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 76,
+      "claim": "Welcome in Villa Sabandari – Hotel Bali",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 77,
+      "claim": "When does your partner’s Balinese massage finish? The spa surely looks inviting. The bath tub in the Spa has been carved out of a massive rock",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 78,
+      "claim": "Wifi fiber optic internet access",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 79,
+      "claim": "You will love the personal service and the cozy atmosphere. How about a refreshing dive in the infinity pool before dinner? Relax in a Bali accommodation that feels like your private Bali villa",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 80,
+      "claim": "a voucher for a day tour in an air conditioned car with driver (see example programs below)",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 81,
+      "claim": "a voucher for a day tour in an air conditioned car with driver (see example programs below) - or a sightseeing trip as passenger in the side car of a motorcycle (see program below)",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 82,
+      "claim": "‘Secret Bali’ captures island’s traditions behind tourist facade",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 83,
+      "claim": "‘The best of both worlds’ in one location. Ideal for travelers looking for exactly this concept or for those who want to rest and recharge their batteries after an adventurous tour of Indonesia",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 84,
+      "claim": "“For the past 15 years we have travelled the world and have stayed in many wonderful accommodations. Villa Sabandari is now at the top.of our list of the very best. We stayed nine nicely quiet nights. “",
+      "claim_type": "SPECIFIC"
+    }
+  ],
+  "arya_villa": [
+    {
+      "claim_number": 1,
+      "claim": "4 Adult + 1 Child - High Speed Internet - 120sqm room - Breakfast - Singel / Double Bed - Private Pool",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 2,
+      "claim": "Aksara Spa, where ancient rituals are inspired by nature and heritage, providing a sanctuary for rejuvenation and relaxation",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 3,
+      "claim": "An infinity swimming pool, offering breathtaking views of the surrounding landscape",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 4,
+      "claim": "Arya Villas Ubud is a haven of tranquility and luxury nestled amidst the stunning rice paddies of Ubud, Bali. Offering world-class service and breathtaking natural beauty, it’s the perfect place for an unforgettable Balinese getaway",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 5,
+      "claim": "At Wayang Restaurant, Our culinary team is dedicated to recreating the essence of Indonesia’s food culture, with a particular focus on encapsulating the vibrant and diverse Balinese cuisine",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 6,
+      "claim": "Balinese Dancing Class",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 7,
+      "claim": "Balinese Dressing Experience",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 8,
+      "claim": "Classic Joglo Villa - Warm hospitality - Experience the ultimate in luxury - Fitness facility - Breathtaking panorama",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 9,
+      "claim": "Complimentary Scheduled Shuttle: Your Easy Connection to Ubud Market",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 10,
+      "claim": "Cool off in our infinity pool overlooking breathtaking rice paddies. Lounge on comfortable sunbeds and soak up the tropical sunshine",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 11,
+      "claim": "Extensive Facilities: Guests can enjoy delectable meals at the on-site restaurant, unwind with rejuvenating treatments at the spa, and benefit from 24-hour room service and convenient shuttle services",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 12,
+      "claim": "Luxurious Private Villas: Each villa boasts a private pool, lush gardens, and modern amenities for ultimate comfort and relaxation",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 13,
+      "claim": "Open for breakfast from 7AM – 11AM, lunch and dinner from 11AM – 11PM",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 14,
+      "claim": "Prime Location: Situated in the heart of Ubud, it’s a stone’s throw away from iconic attractions like the Monkey Forest, Ubud Art Market, and Tegalalang Rice Terraces",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 15,
+      "claim": "Refresh and rejuvenate with our en-suite bathrooms featuring both hot and cold water options and a powerful shower",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 16,
+      "claim": "Relax and let us take care of your transportation needs. Enjoy our complimentary shuttle to Ubud or book our convenient airport transfer service",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 17,
+      "claim": "Residential Two Bedroom Private Pool Villa",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 18,
+      "claim": "Single, Couple & Group Tours Available",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 19,
+      "claim": "Stay cool and refreshed in our guest rooms, equipped with modern air conditioning systems",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 20,
+      "claim": "Take advantage of our complimentary scheduled shuttle service, designed to simplify your trip from your Villa door to the bustling Ubud Art Market and back",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 21,
+      "claim": "Two Bedroom Familly Private Pool Villa",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 22,
+      "claim": "Upon arrival, experience the warmth of Balinese hospitality with a genuine smile and a complimentary welcome drink, specially prepared to refresh you",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 23,
+      "claim": "Variety of Villa Options: Choose from a range of villas, from cozy wooden suites with garden or rice paddy views to spacious two-bedroom villas with private pools and kitchens, perfect for families or groups",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 24,
+      "claim": "Wayang Restaurant, a culinary journey through authentic Indonesian flavors and Western delicacies, meticulously prepared to tantalize your taste",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 25,
+      "claim": "We provide dedicated drop-off and pick-up at fixed times throughout the day, ensuring you can comfortably plan your shopping and sightseeing without worry. It’s the safest and easiest way to reach the heart of Ubud",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 26,
+      "claim": "World-Class Service: The friendly and attentive staff are dedicated to providing exceptional hospitality and ensuring a seamless and memorable stay",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 27,
+      "claim": "“Discover why our guests love staying with us. They rave about our world-class amenities, exceptional service, and stunning location.”",
+      "claim_type": "SPECIFIC"
+    }
+  ],
+  "bucu_view": [
+    {
+      "claim_number": 1,
+      "claim": "1 Double Bed + 1 Single Bed",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 2,
+      "claim": "1 bottle of wine",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 3,
+      "claim": "1 bottle of wine - Romantic dinner menu - 1 time 60 minutes Balinese massage for 2 pax - Flower arrangements on bed and bathtub",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 4,
+      "claim": "1 bottle of wine - Simple hand bouquet - Romantic dinner menu - Full Balinese decoration - Free photoshoot",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 5,
+      "claim": "1 time 60 minutes Balinese massage for 2 pax",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 6,
+      "claim": "1. Odalan. The coming of the Gods on temple anniversary",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 7,
+      "claim": "10 pieces of Yoga Mats",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 8,
+      "claim": "2. Nyepi. Balinese New Year, the day of silence when the whole island shuts",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 9,
+      "claim": "5. Tumpek. Every 35 days, Balinese make offering to valuable properties",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 10,
+      "claim": "All diners are required to sanitize their hands before entering the restaurant",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 11,
+      "claim": "An extensive an infinity pool perched next to the Restaurant offers amazing",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 12,
+      "claim": "As it has always been, the safety and security of our guests and team members remains our highest",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 13,
+      "claim": "BUCU VIEW UBUD RESORT",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 14,
+      "claim": "Baked potato & buttered rice",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 15,
+      "claim": "Bali Culture Tour",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 16,
+      "claim": "Bali has a natural flair of starting small talks. If you stumble across our staff members asking",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 17,
+      "claim": "Bali is renowned for its bright and richly cultural",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 18,
+      "claim": "Bali is renowned for its bright and richly cultural ceremonies. There are numerous island-wide religious",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 19,
+      "claim": "Bali is renowned for its bright and richly cultural ceremonies. There are numerous island-wide religious festivals to mark sacred days according to the",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 20,
+      "claim": "Balinese Cooking Experience with Lunch",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 21,
+      "claim": "Balinese House - Pura Desa Batuan - Gallery of Paiting - Tegenungan Waterfall",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 22,
+      "claim": "Balinese chicken wings drumsticks // Grilled prawn // Bacon roll with vegetable minced chicken // Beef sausage skewer / Grilled mahi-mahi // Vegetable skewers // Sweet corn",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 23,
+      "claim": "Balinese prayers includes honoring the shadow and light to find balance in life",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 24,
+      "claim": "Baris and Barong Dancer",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 25,
+      "claim": "Baris and Barong Dancer - Celuk Village - Mas Village - Tegenungan Waterfall - Balinese House",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 26,
+      "claim": "Bathrobes & slipper",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 27,
+      "claim": "Bathtub with infinity pool view",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 28,
+      "claim": "Bathtub with river view",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 29,
+      "claim": "Batuan Half Day Tour",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 30,
+      "claim": "Batubulan Half Day Tour",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 31,
+      "claim": "Batukaru : Peaceful Hindu Temple In The Jungle",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 32,
+      "claim": "Bedugul : The Botanical garden & lake Bratan temple",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 33,
+      "claim": "Bedugul IDR 600,000",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 34,
+      "claim": "Besakih – East Part of Bali",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 35,
+      "claim": "Blue Lagoon Padang Bai Snorkeling Tour",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 36,
+      "claim": "Bucu River Spa",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 37,
+      "claim": "Bucu View Resort presents to you a special way to always welcome the full moon and bathe by its light the very same night, accompanied by Balinese dance performance",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 38,
+      "claim": "Bucu View Ubud Resort",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 39,
+      "claim": "Buterfly Park Kemenuh : Buterfly Park Kemenuh",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 40,
+      "claim": "Call our reception for your transfer arrangement",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 41,
+      "claim": "Celuk Village : The Gold & Silver smith",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 42,
+      "claim": "DAILY PRIVATE TOUR",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 43,
+      "claim": "DELIVER GENUINE BALINESE HOSPITALITY.< Back to article",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 44,
+      "claim": "Deep cleaning and sanitization of the hotel, including public areas and guest rooms. Hospital-grade",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 45,
+      "claim": "Deep cleaning and sanitization of the hotel, including public areas and guest rooms. Hospital-grade disinfectants are used for these processes. Surfaces, corridors, curtains etc. are sanitized",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 46,
+      "claim": "Enjoy a relaxing bath with flower petals decoration. The design is based on your request. (RIVER POOL VILLA, VALLEY SUITE & GARDEN SUITE - IDR 500,000++)",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 47,
+      "claim": "Enjoy a relaxing variety of massages. Prices are in thousand Rupiah and subject to 21% tax and service",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 48,
+      "claim": "Flower Pool Arrangements",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 49,
+      "claim": "Flower arrangements on bed and bathtub",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 50,
+      "claim": "Food tongs are replaced frequently",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 51,
+      "claim": "Free Mandala Flowers Decoration as guest request - 10 pieces of Yoga Mats - 1 Gallon of Mineral Water with a Dispenser - Free Welcome Drinks",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 52,
+      "claim": "Free Welcome Drinks",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 53,
+      "claim": "Full Balinese decoration",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 54,
+      "claim": "Full Day Tours (MAX 8 HOURS) IDR 800,000",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 55,
+      "claim": "GARDEN DELUXE ROOM",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 56,
+      "claim": "GARDEN SUITE ROOM",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 57,
+      "claim": "Garden BBQ Night",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 58,
+      "claim": "Garden BBQ Night, starting from 07:00 PM until 10:00 PM",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 59,
+      "claim": "Goa Gajah Tample - Tegenungan Waterfall - Coffee Plantation - Butterfly Park - Mas Village",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 60,
+      "claim": "Goa Lawah : The Bat Cave Tample - Tirta Empul : The holy Spring Temple - Batur Temple - Temen : Spices and Organic Coffee Plantation",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 61,
+      "claim": "Gunung Kawi : The Rocky Temple",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 62,
+      "claim": "Gunung Kawi : The Rocky Temple - Tampak Siring : The holy Spring Temple - Kintamani : The Vulcano and Lake Creater View - Tegalalang : Rice Terrace View - Temen : Spices and Organic Coffee Plantation",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 63,
+      "claim": "Guwang Hidden Canyon : Hidden Canyon Beji Guwang - Tegenungan Waterfall : popular waterfall in ubud area - Buterfly Park Kemenuh : Buterfly Park Kemenuh - Lodtunduh Painting Galery : painting Village",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 64,
+      "claim": "Half Day Tours (MAX 4 HOURS) IDR 550,000",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 65,
+      "claim": "Have a start of a blissful day with a good breakfast, floating on the pool for only IDR 200,000++/tray",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 66,
+      "claim": "Hopefully, your Bali trip experience will be a smooth sail",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 67,
+      "claim": "Hospital grade hand sanitizers are available at public area, restaurant entrance and reception",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 68,
+      "claim": "Hot & cold shower and bath",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 69,
+      "claim": "Hourly sanitization for hotel washrooms",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 70,
+      "claim": "Hourly sanitization for hotel washrooms. - To minimize contact and risk of cross-contamination, only limited public facilities will open",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 71,
+      "claim": "Housekeeping attendants are stationed at the washrooms to ensure frequent sanitization",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 72,
+      "claim": "Increase frequency of servicing and cleaning of individual air-condition units in each guest room",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 73,
+      "claim": "Jimbaran Beach : Sea Food center",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 74,
+      "claim": "Jimbaran/Nusa Dua IDR 500,000",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 75,
+      "claim": "Kantolampo : Hidden gen in bali",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 76,
+      "claim": "Kintamani : The Vulcano and Lake Creater View",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 77,
+      "claim": "Kintamani-Active Volcano Tour",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 78,
+      "claim": "Lempuyang temple : Gate to Heaven Tample",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 79,
+      "claim": "Lempuyang temple : Gate to Heaven Tample - Tirta Gangga : The Water Garden - Temen : Spices and Organic Coffee Plantation",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 80,
+      "claim": "Light and healthy lunch menu, mix of sandwiches and salads",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 81,
+      "claim": "Light and healthy lunch menu, mix of sandwiches and salads. In the evening the",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 82,
+      "claim": "Light and healthy lunch menu, mix of sandwiches and salads. In the evening the western, Asian menu is mixed with the weekly Acoustic night program for the true Ubud Experience",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 83,
+      "claim": "Lod Tunduh : painting Village",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 84,
+      "claim": "Lod Tunduh : painting Village - Mengwi : Royal family temple - Padang – padang Beach : White sand beach - Tanah Lot : Temple on The Sea and Wonderful Sunset",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 85,
+      "claim": "Lodtunduh : Painting Village",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 86,
+      "claim": "Lodtunduh Painting Galery : painting Village",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 87,
+      "claim": "Maid Service - Paid Airport Shuttle - Free Wi-Fi Internet Access Included - Laundry - Internet Services - Currency Exchange - Car Rental",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 88,
+      "claim": "Markers have been indicated at the reception and restaurant entrance to facilitate safe distancing",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 89,
+      "claim": "Mas Village : The Wood Carving Center",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 90,
+      "claim": "Mas Village : The Wood Carving Center - Celuk Village : The Gold & Silver smith - Uluwatu Temple : The Historical temple on the Rock - Jimbaran Beach : Sea Food center",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 91,
+      "claim": "Mengwi : Royal Family Temple",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 92,
+      "claim": "Mengwi : Royal family temple",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 93,
+      "claim": "Mengwi : The Royal Family Temple",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 94,
+      "claim": "Mixed green salad with honey lime dressing - Baked potato & buttered rice - Sliced tropical fruit",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 95,
+      "claim": "Offering additional space, this newly renovated room features views of the river and jungle",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 96,
+      "claim": "Offering additional space, this newly renovated room features views of the river and jungle. It has a TV and a fridge with minibar",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 97,
+      "claim": "Offering additional space, this newly renovated room features views of the river and rice fields",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 98,
+      "claim": "Offering additional space, this newly renovated room features views of the river and rice fields. It has a TV, mosquito nets, and a fridge with minibar",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 99,
+      "claim": "On-Site Parking - Work Desk - Garden - Terrace - Free Parking - Safety Deposit Box - Valet Parking - Private parking",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 100,
+      "claim": "Organization and other relevant health and government authorities according to each location, and we are",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 101,
+      "claim": "Paid Airport Shuttle",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 102,
+      "claim": "Perean : Spices and Organic Coffee Plantation",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 103,
+      "claim": "Private BBQ Night",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 104,
+      "claim": "Private Swimming Pool",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 105,
+      "claim": "RIVER POOL VILLA",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 106,
+      "claim": "Romantic Candlelight Dinner",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 107,
+      "claim": "Romantic Sunset Dinner",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 108,
+      "claim": "Romantic dinner menu",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 109,
+      "claim": "Rooms are sprayed with germs killer as an additional step to ensure a sanitized and hygienic",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 110,
+      "claim": "Rooms are sprayed with germs killer as an additional step to ensure a sanitized and hygienic environment",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 111,
+      "claim": "Sideman : Nice view of rice terrace and countryside",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 112,
+      "claim": "Sideman : Nice view of rice terrace and countryside - Blue Lagoon : Good place for snorkeling and diving - TirtaGangga : The Water garden",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 113,
+      "claim": "Singaraja-Lovina North of Bali Tour",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 114,
+      "claim": "Sky Yoga Shala Package",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 115,
+      "claim": "Tables are spaced out at least 1-metre apart to facilitate safe distancing. Markers have also been",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 116,
+      "claim": "Taman Ayun : Royal Family Tample",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 117,
+      "claim": "Taman Ayun : Royal Family Tample - Sangeh : Monkey Forest - Bedugul : The Botanical garden & lake Bratan temple - Temen : Spices and Organic Coffee Plantation",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 118,
+      "claim": "Taman Nusa : Miniatur of the Indonesia Island",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 119,
+      "claim": "Tampak Siring : The holy Spring Temple",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 120,
+      "claim": "Tanah Lot : Temple on The Sea and Wonderful Sunset",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 121,
+      "claim": "Tea & coffee making facilities",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 122,
+      "claim": "Tegalalang : Rice Terrace View",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 123,
+      "claim": "Tegalalang Half Day Tour",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 124,
+      "claim": "Tegalalang Rice terrace",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 125,
+      "claim": "Tegalalang Rice terrace - Swing Activity - Coffe Plantation - Holy Sring Tample - Gunung Kawi Tample",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 126,
+      "claim": "Tegenungan Half Day Tour",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 127,
+      "claim": "Tegenungan Waterfall : popular waterfall in ubud area",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 128,
+      "claim": "Temen : Spices and Organic Coffee Plantation",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 129,
+      "claim": "Temperature screening is conducted at our entrances, for guests and staff. Individuals with a",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 130,
+      "claim": "The Hotel’s vehicle is available for following transfer services",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 131,
+      "claim": "The Price at Rp. 550.000/Car",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 132,
+      "claim": "The Price at Rp. 700.000/Car",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 133,
+      "claim": "The Price at Rp. 800.000/Car",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 134,
+      "claim": "The Price at Rp. 900.000/Car",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 135,
+      "claim": "The Price at Rp.800.000/Car",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 136,
+      "claim": "The Restaurant is located in the eficentrum resort with 180 degree views towards the",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 137,
+      "claim": "The best time to visit Bali is during the dry season all throughout May to September",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 138,
+      "claim": "The pool is stunningly skirted with garden, creating the sensation of being afloat",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 139,
+      "claim": "The pool is stunningly skirted with garden, creating the sensation of being afloat in the greeneries of ubud",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 140,
+      "claim": "The seats of meeting delegates are spaced out at least 1-metre apart, with clear acrylic partitions",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 141,
+      "claim": "The tap water in Bali in not suitable for drinking",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 142,
+      "claim": "This air-conditioned room comes with a TV and a fridge with minibar. The private bathroom offers hot water",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 143,
+      "claim": "This air-conditioned room comes with a TV, mosquito nets, and a fridge with minibar. The",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 144,
+      "claim": "This air-conditioned room comes with a TV, mosquito nets, and a fridge with minibar. The private bathroom offers hot water",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 145,
+      "claim": "Tirta Empul : The holy Spring Temple",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 146,
+      "claim": "Tirta Gangga : The Water Garden",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 147,
+      "claim": "TirtaGangga : The Water garden",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 148,
+      "claim": "Toilet & shower",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 149,
+      "claim": "Tour Desk - Wi-Fi/Wireless LAN",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 150,
+      "claim": "Ubud Waterfall Tour",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 151,
+      "claim": "Ubud. Kepitu is taken from a monkey forest near the resort, a monkey monkey in Bali",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 152,
+      "claim": "Uluwatu -Jimbaran tour",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 153,
+      "claim": "Uluwatu Temple : The Historical temple on the Rock",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 154,
+      "claim": "Valley Suite Joglo on the Ground Floor",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 155,
+      "claim": "Valley Suite on the Ground Floor with Pool View",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 156,
+      "claim": "Valley Suite with Balcony",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 157,
+      "claim": "Wana Bucu Restaurant at Bucu View Resort is the main restaurant at Bucu View Resort",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 158,
+      "claim": "Whether you’re planning a family trip, solo travel or a conducted tour- there are always some travel",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 159,
+      "claim": "Whether you’re planning a family trip, solo travel or a conducted tour- there are always some travel hacks to know before planning your next trip to Bali",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 160,
+      "claim": "With fresh rosella drinks",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 161,
+      "claim": "You may choose to take the arrangements with Floating Breakfast OR 2 Glasses of Mojitos. (RIVER POOL VILLA ONLY - IDR 2,000,000)",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 162,
+      "claim": "a conducted tour- there are always some travel hacks",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 163,
+      "claim": "and a bottle of ice cold beer or a glass of our signature cocktails",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 164,
+      "claim": "before you inhale the serene bliss of Bali!",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 165,
+      "claim": "cocktails. Designed in the form of a joglo using iron wood, it creates the true",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 166,
+      "claim": "coffee breaks and after the departure of guests",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 167,
+      "claim": "festivals to mark sacred days according to the Balinese calendar that you can witness or be part of",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 168,
+      "claim": "hacks to know before planning your next trip to Bali. Being aware of a few things before you reach a new",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 169,
+      "claim": "in the greeneries of ubud",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 170,
+      "claim": "jatiluwih : The Best Rice Terrace View in Bali",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 171,
+      "claim": "place can always come in handy. So here are 6 travel hacks for Bali that you will be thankful you knew",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 172,
+      "claim": "pool and the forest landscape creates and a perfect atmosphere for ice cold beer and",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 173,
+      "claim": "private bathroom offers hot water",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 174,
+      "claim": "to know before planning your next trip to Bali",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 175,
+      "claim": "view over the river and surrounding nature. Unwind and relax with your favorite book",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 176,
+      "claim": "western, Asian menu is mixed with the weekly Acoustic night program for the true",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 177,
+      "claim": "“We provide the Yoga Shala only, without the instructor. The guests can book the Yoga Shala based on their retreat. Requests for a yoga instructor are arrangeable, and the additional charge would depend on the instructor",
+      "claim_type": "SPECIFIC"
+    }
+  ],
+  "gayatri": [
+    {
+      "claim_number": 1,
+      "claim": "50 m² - Balcony - Garden view - Inner courtyard view - Air conditioning",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 2,
+      "claim": "60 m² - Balcony - Garden view - Inner courtyard view - Air conditioning",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 3,
+      "claim": "Daily Yoga at Gayatri",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 4,
+      "claim": "Discover a sanctuary of serenity at our Spa, where traditional Balinese healing meets natural harmony. Surrounded by tranquil rice fields, each treatment is designed to rejuvenate your body, calm your mind, and awaken your spirit",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 5,
+      "claim": "Enjoy refreshing drinks crafted from natural ingredients as you take in the gentle breeze and serene views of the rice terraces",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 6,
+      "claim": "Every day at 6:45 AM – 7:45 AM, we invite our in-house guests to join a free yoga session guided by our professional teacher in the peaceful setting of our Yoga Shala",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 7,
+      "claim": "Free toiletries - Bathrobe - Bidet - Toilet - Bathtub or shower - Slippers - Hairdryer - Toilet paper",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 8,
+      "claim": "Free toiletries - Shower - Bathrobe - Bidet - Toilet - Slippers - Hairdryer - Toilet paper",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 9,
+      "claim": "Guests will have a special experience as this double room provides a hot tub. The spacious double room offers air conditioning, a private entrance, a terrace with garden views as well as a private bathroom featuring a bath. The unit offers 1 bed",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 10,
+      "claim": "Queen Room With Garden View",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 11,
+      "claim": "Superior King Room",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 12,
+      "claim": "Superior Queen Room",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 13,
+      "claim": "Superior Twin Room with Garden View",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 14,
+      "claim": "Surrounded by the calm energy of Ubud mornings, our sessions are designed to help you reconnect with your body, breath, and inner clarity whether you’re a beginner or experienced yogi",
+      "claim_type": "SPECIFIC"
+    },
+    {
+      "claim_number": 15,
+      "claim": "The hot tub is a top feature of this double room. The spacious double room features air conditioning, a private entrance, a balcony with garden views as well as a private bathroom boasting a bath. The unit has 1 bed",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 16,
+      "claim": "The spacious double room features air conditioning, a private entrance, a terrace with garden views as well as a private bathroom boasting a shower. The unit has 1 bed",
+      "claim_type": "GENERAL"
+    },
+    {
+      "claim_number": 17,
+      "claim": "This twin room’s standout feature is the hot tub. The spacious twin room offers air conditioning, a private entrance, a terrace with garden views as well as a private bathroom boasting a bath. The unit has 2 beds",
+      "claim_type": "GENERAL"
+    }
+  ]
+}
